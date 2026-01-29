@@ -1,4 +1,4 @@
-Click here to watch => https://shaping-cart.vercel.app/products
+Click here to watch => https://shaping-cart.vercel.app/
 
 # React + Vite
 
